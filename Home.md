@@ -1,2 +1,2 @@
-## Marco Referencial
-¿Qué es BigData?
+## BigData
+# ¿Qué es BigData?
