@@ -42,6 +42,6 @@ infoRetail (2018). _¿Qué tamaño tiene el Big Data?_ Recuperado de: https://ww
 
 Rafael, Barranco (2012) _¿Qué es Big Data?_ Recuperado de: https://developer.ibm.com/es/articles/que-es-big-data/
 
-Julián, Lara (2018) _Las cinco V del Big Data_ Recuperado de: https://www.eadic.com/las-cinco-v-del-big-data/
+Julián, Lara (2018) _Las cinco V del Big Data._ Recuperado de: https://www.eadic.com/las-cinco-v-del-big-data/
 
 
