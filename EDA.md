@@ -30,6 +30,6 @@ a una observación como un punto específico (data point en inglés).
 
 # Bibliografía
 
-* Grolemund, G., & Wickham, H. (2020). 7 Análisis exploratorio de datos (EDA) | R para Ciencia de Datos. Retrieved 19 June 2020, from https://es.r4ds.hadley.nz/an%C3%A1lisis-exploratorio-de-datos-eda.html
-* Altamirano, G. (2017). ANÁLISIS EXPLORATORIO DE DATOS. Retrieved 19 June 2020, from http://www.ub.edu/aplica_infor/spss/cap2-3.htm
+* Grolemund, G., & Wickham, H. (2020). _7 Análisis exploratorio de datos (EDA)._ Recuperado de: https://es.r4ds.hadley.nz/an%C3%A1lisis-exploratorio-de-datos-eda.html
+* Altamirano, G. (2017). _ANÁLISIS EXPLORATORIO DE DATOS._ Recuperado de: http://www.ub.edu/aplica_infor/spss/cap2-3.htm
 
