@@ -12,6 +12,10 @@ De esta forma se observa que no es posible describir un tamaño específico, tan
 ## ¿Cuáles son las características que definen un Big Data?
 Se dice que las características esenciales de un Big Data son 5, denominadas las 5V's ( Volumen, Variedad, Velocidad, Veracidad y Valor), aunque algunos expertos apuntan también a la  la variabilidad, visualización y verificación, las 5V's es la interpretación mas reconocida para definir los Big Data.
 
+<p align="center">
+  <img src=https://www.auraportal.com/wp-content/uploads/2020/01/big-data-las-5-v-infografia-1024x817.png />
+</p>
+
 Según Define (Lara, 2018) docente máster en Big Data y Business Intelligence de EADIC:
 ### Volumen: 
 El volumen se entiende que es de gran tamaño compuesto por multimedia, transacciones, entre otros, tanto que no pueden ser almacenados en ordenadores normales debido a su masividad, estos requieren tecnología especial.
