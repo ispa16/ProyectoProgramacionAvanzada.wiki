@@ -9,7 +9,7 @@ Santiago David García Jaén<br>
 Israel Andrés Tapia Morales<br>
 <h2>Docente</h2>
 Jorge Afranio López Vargas
-<h2>Ciclo Académico</h2><br>
+<h2>Ciclo Académico</h2>
 Abril 2020 - Agosto 2020 </div>
 
 ## Objetivo
