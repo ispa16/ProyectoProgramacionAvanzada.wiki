@@ -11,10 +11,9 @@ Así también se destaca que Apache Spark es una "evolución" del framework Hado
 
 ## ¿Cómo funciona Apache Spark?
 Spark usa un sistema de grafos DAG y RDD.
-* **DAG** (Grafo Acíclico Dirigido): Tipo de Grafo dirigido que no tiene ciclos, es decir para cada nodo del grafo, no hay camino que comience y finalice en el mismo nodo
-* **RDD** (Resilient Distributed Dataset): Permite la operación de grandes cantidades de datos dentro de clusters ( granjas de computadoras unidos entre sí con una red de alta velocidad y que se comportan como si fuesen un único servidor), muchas veces es necesario usar dichos datos, es por ello que se crean objetos de tipo RDD dentro de la memoria cache para mejorar su efectividad y procesamiento (GeekyTheory, 2017).
+* **DAG (Grafo Acíclico Dirigido):** Tipo de Grafo dirigido que no tiene ciclos, es decir para cada nodo del grafo, no hay camino que comience y finalice en el mismo nodo
+* **RDD (Resilient Distributed Dataset):** Permite la operación de grandes cantidades de datos dentro de clusters ( granjas de computadoras unidos entre sí con una red de alta velocidad y que se comportan como si fuesen un único servidor), muchas veces es necesario usar dichos datos, es por ello que se crean objetos de tipo RDD dentro de la memoria cache para mejorar su efectividad y procesamiento (GeekyTheory, 2017).
 
-Todo esto con funcionalidades en paralelo.
 En pocas palabras lo que da la funcionalidad a spark es que se basa específicamente en el procesamiento de datos evitando el guardado de datos en mayor parte para aumentar su eficiencia, al contrario de _Hadoop_ que era un motor de HDFS(almacenamiento persistente) y de procesamiento llamado MapReduce.
 
 
@@ -28,12 +27,30 @@ En pocas palabras lo que da la funcionalidad a spark es que se basa específicam
 * Procesamiento en tiempo real 
 * Uso de funcionalidades como los grafos acíclicos DAG y de RDD, con una evaluacion "perezosa" lo que consigue es que las transformaciones que vamos realizando sobre los RDD, no se resuelven, si no que se van almacenando en un grafo acíclico. (Requena, 2018)
 
+
+## ¿Cuáles son los componentes que integran Apache Spark?
+Los componentes principales que integran a Apache Spark son:
+### Spark Core
+Es el núcleo del framework. Mediante interfaces de programación Java, Python, Scala y R centradas en la abstración de RDDs. (Calvo, 2018)
+### Spark SQL
+Módulo que permite el procesamiento de datos que se encuentran estructurados y semi-estructurados. Con este módulo vamos a poder transformar y realizar operaciones sobre los RDD o los dataframes. (Requena, 2018)
+### Spark Streaming
+Permite la obtención de datos en tiempo real. Con este módulo podemos ingestar los datos de esa fuente y volcarlos a un destino produciendose una serie de transformaciones en el proceso.
+### Spark MLLib
+Librería que contiene numerosos algoritmos de Machine Learning, tanto de clusterización, clasificación, regresión, etc. Nos permite poder utilizar algoritmos de Machine Learning con una mayor flexibilidad.
+### Spark Graph
+Es la capa de procesamiento gráfico. Permite el procesamiento de grafos (DAG), es decir usar los grafos, con sus nodos y aristas, e ir realizando operaciones. (Requena, 2018)
+<p align="center">
+  <img src=https://databricks.com/wp-content/uploads/2019/02/largest-open-source-apache-spark.png width="400" height="300"/> 
+</p>
+
+
 # Bibliografía
 
 Miguel, Moraleja (2018). _Apache Spark: Introducción, qué es y cómo funciona._ Recuperado de: https://www.icemd.com/digital-knowledge/articulos/apache-spark-introduccion-que-es-y-como-funciona/
 
 GeekyTheory (2017). _Apache Spark: qué es y cómo funciona._ Recuperado de: https://geekytheory.com/apache-spark-que-es-y-como-funciona
 
-DataBricks (2017). _Apache Spark: qué es y cómo funciona._ Recuperado de: https://geekytheory.com/apache-spark-que-es-y-como-funciona
+Diego, Calvo (20 Junio 2018). _Componentes de Apache Spark._ Recuperado de: https://www.diegocalvo.es/componentes-de-apache-spark/
 
 Abraham, Requena (2018). _Qué es Apache Spark._ Recuperado de: https://openwebinars.net/blog/que-es-apache-spark/
