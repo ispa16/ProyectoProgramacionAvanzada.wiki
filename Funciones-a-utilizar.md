@@ -40,3 +40,5 @@ Nos regresa los valores en la columna que no sean nulos es decir que no esten va
 Nos permite contar los elementos que hay dentro de una columna<br>
 `data.select("grupo_ocupacion","ingreso_laboral").groupBy("grupo_ocupacion").count`
 * ## .summary()
+Realiza un analisis estadistico de todas las columna<br>
+`data.summary`
