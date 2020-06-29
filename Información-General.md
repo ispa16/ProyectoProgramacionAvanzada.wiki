@@ -12,9 +12,7 @@ El archivo "Datos_ENEMDU_PEA_v2.csv" fue descargado desde la base de datos de EN
 
 Los datos proveídos por el INEC son considerados como información proveniente de una fuente gubernamental constituida por expertos en el desarrollo de análisis estadísticos de la población. La misma ofrece el cumplimiento de decretos sociales de nuestro país y a su vez el cumplimiento de artículos de la constitución de 2008 referente a la la Ley Orgánica de Transparencia y Acceso a la Información Pública (LOTAIP), que garantizan el correcto desarrollo de la misma, contando con todas las firmas de aprobación necesarias para ser calificada como una información valida y consistente. <a href="https://www.ecuadorencifras.gob.ec/institucional/transparencia/">(Para mas información acerca de los controles de eficiencia y transparencia de la misma visite la pagina oficial del INEC)</a>
 
-El INEC es una institucion especializada en el control, desarrollo y 
-
-
+El INEC es una institución especializada en obtención, desarrollo, control y análisis de datos relevantes de la población ecuatoriana mediante estadísticas, especializada en factores sociales tales como educación, demografía, población, agricultura, entre otros. El análisis de este proyecto se centra en la data obtenida durante el desarrollo de la encuesta para determinar la tasa de empleo, desempleo y subempleo del país (ENEMDU), concretamente desde al año 2015-2019.
 
 ## ENEMDU 
 
