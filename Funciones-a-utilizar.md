@@ -1,6 +1,6 @@
 # Funciones a utilizar
 
-* ## .col :
+* ## .col() :
 Nos permite seleccionar una columna del data set<br>
 `data.col("ingreso_laboral")`
 
