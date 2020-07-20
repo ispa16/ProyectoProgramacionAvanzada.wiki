@@ -52,3 +52,6 @@ Calcula una tabla de frecuencias por pares de las columnas dadas.
 * ## .pivot()
 Agrupa datos procedentes de otro data frame de mayor tamaño
 `data.groupBy("anio").pivot("genero").avg("edad").orderBy("anio").show`
+* ## z.show()
+Permite visualizar el contenido de un data frame y configurar la visualizacion
+`z.show(data)`
