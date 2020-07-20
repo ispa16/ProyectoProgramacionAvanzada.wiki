@@ -9,7 +9,7 @@ esta permite el uso de un notebook que combina el código basado en diferentes l
 
 Se puede ejemplificar una herramientas web que hacen uso de notebooks y su efectividad, tal como Jupyter notebooks que mantiene la integración con diversos lenguajes de programación (Python, Scala, R) pero con una interfaz gráfica, zeppelin funciona de manera similar pero centrado a la analítica de datos interactivo mediante lenguajes y tecnologías (Shell, Spark, SparkSQL, Hive, Elasticsearch, R, Scala, Python, entre otros mas).
 
-## ¿Qué ventajas ofrece?
+## Características
 
 Según describe Vivas (2017) una de las ventajas que ofrece diversas funciones para las aplicaciones: "Apache Zeppelin es una más que buena solución para poder implementar visualizaciones de analítica de datos como web notebook. Es decir, podremos generar a partir de su webserver un Dashboard con nuestras analíticas o, también, en formato embedded dentro de nuestras propias aplicaciones". 
 
