@@ -39,7 +39,7 @@ Muchas veces es necesario realizar la convergencia de datos hacia los objetos RD
 
 * **Narrow transformation:** Este tipo de transformación se utiliza cuando los datos que se necesitan tratar se encuentran en la misma partición del RDD y no existe la necesidad de realizar una mezcla de dichos datos para obtenerlos todos, esta transformación son comúnmente usadas por las funciones _filter(), sample(), map() o flatMap()_.
 
-* **Wide transformation:** Spark utiliza esta transformación cuando la lógica de la aplicación necesita datos que se encuentran en diferentes particiones de un RDD y es necesario mezclar dichas particiones para agrupar los datos necesarios en un RDD determinado. Estas funciones son ejemplificadas por lo general con _groupByKey() o reduceByKey()_.
+* **Wide transformation:** Spark utiliza esta transformación cuando la lógica de la aplicación necesita datos que se encuentran en diferentes particiones de un RDD y es necesario mezclar dichas particiones para agrupar los datos necesarios en un RDD determinado. Estas funciones son ejemplificadas por lo general con _groupByKey() o reduceByKey()_. (GeekyTheory, 2017)
 
 <p align="center"> <img src= https://geekytheory.com/wp-content/uploads/2015/07/wide-narrow-transformacion-spark-apache.png width="450" height="300"/> </p>
 
