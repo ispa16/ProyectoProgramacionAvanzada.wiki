@@ -42,3 +42,13 @@ Nos permite contar los elementos que hay dentro de una columna<br>
 * ## .summary()
 Realiza un analisis estadistico de todas las columna<br>
 `data.summary`
+
+* ## .stat()
+Permite acceder a funciones de estadistidaca para los dataframes<br>
+`data.stat`
+* ## .stat.crosstab()
+Calcula una tabla de frecuencias por pares de las columnas dadas.
+`data.stat.crosstab("anio", "genero").orderBy("anio_genero")`
+* ## .pivot()
+Agrupa datos procedentes de otro data frame de mayor tamaño
+`data.groupBy("anio").pivot("genero").avg("edad").orderBy("anio").show`
