@@ -19,6 +19,24 @@ En pocas palabras lo que da la funcionalidad a spark es que se basa específicam
 
 > Spark soporta el flujo de datos acíclico. Cada tarea de Spark crea un DAG de etapas de trabajo para que se ejecuten en un determinado cluster. En comparación con MapReduce, el cual crea un DAG con dos estados predefinidos (Map y Reduce), los grafos DAG creados por Spark pueden tener cualquier número de etapas. Spark con DAG es más rápido que MapReduce por el hecho de que no tiene que escribir en disco los resultados obtenidos en las etapas intermedias del grafo. MapReduce, sin embargo, debe escribir en disco los resultados entre las etapas Map y Reduce (GeekyTheory, 2017) 
 
+
+### Ejecución de un Programa
+Según GeekyTheory (2017) se puede describir la ejecución de un programa normal de la siguiente manera:
+
+1. Se empieza usando una variable de entorno llamada _context_, la misma se crea como un objeto RDD usándolo como lectura de datos de fichero, bases de datos o cualquier otra fuente de información disponible para el sistema.
+
+2. Una vez creado el RDD inicial se realizan transformaciones para crear más objetos RDD a partir del primero. Dichas transformaciones se expresan en términos de programación funcional y no modifican o eliminan el objeto RDD original, sino que crean uno nuevo.
+
+3. Tras realizar las acciones y transformaciones necesarias sobre los datos, los objetos RDD deben converger para crear el RDD final. Este RDD puede ser almacenado.
+
+4. Cuando el programa comienza su ejecución crea un grafo similar al de la figura siguiente en el que los nodos son objetos RDD y las uniones entre ellos son operaciones de transformación. El grafo de la ejecución es un DAG y, cada grafo es una unidad atómica de ejecución. En la figura siguiente, las líneas rojas representan transformación y las verdes operación.
+
+<p align="center"> <img src= https://geekytheory.com/wp-content/uploads/2015/07/rddproceso.png width="200" height="300"/> </p>
+
+### Transformaciones de datos
+
+
+
 ## ¿Cuáles son los características principales de Apache Spark?
 * Integración de diferentes módulos de Apache como Hadoop
 * Trabaja en Memoria, ofrece mayor velocidad de procesamiento
@@ -43,6 +61,7 @@ Es la capa de procesamiento gráfico. Permite el procesamiento de grafos (DAG), 
 <p align="center">
   <img src=https://databricks.com/wp-content/uploads/2019/02/largest-open-source-apache-spark.png width="400" height="300"/> 
 </p>
+
 
 
 # Bibliografía
