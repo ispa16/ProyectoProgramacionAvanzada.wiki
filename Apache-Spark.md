@@ -35,6 +35,14 @@ Según GeekyTheory (2017) se puede describir la ejecución de un programa normal
 
 ### Transformaciones de datos
 
+Muchas veces es necesario realizar la convergencia de datos hacia los objetos RDD, spark dentro de su codificación contiene dos tipos de transformaciones:
+
+* **Narrow transformation:** Este tipo de transformación se utiliza cuando los datos que se necesitan tratar se encuentran en la misma partición del RDD y no existe la necesidad de realizar una mezcla de dichos datos para obtenerlos todos, esta transformación son comúnmente usadas por las funciones _filter(), sample(), map() o flatMap()_.
+
+* **Wide transformation:** Spark utiliza esta transformación cuando la lógica de la aplicación necesita datos que se encuentran en diferentes particiones de un RDD y es necesario mezclar dichas particiones para agrupar los datos necesarios en un RDD determinado. Estas funciones son ejemplificadas por lo general con _groupByKey() o reduceByKey()_.
+
+<p align="center"> <img src= https://geekytheory.com/wp-content/uploads/2015/07/wide-narrow-transformacion-spark-apache.png width="450" height="300"/> </p>
+
 
 
 ## ¿Cuáles son los características principales de Apache Spark?
