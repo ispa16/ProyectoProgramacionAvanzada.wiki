@@ -1,7 +1,7 @@
 # Funciones a utilizar
 Este apartado se centra especialmente en especificar las funciones o comandos que tuvieron lugar a lo largo del análisis de datos, realizado con las herramientas previamente mencionadas (Apache Spark y Apache Zeppelin).
 ## Columnas
-### ¿Como se observa la información una columna?
+### ¿Como se señala y se usa la información una columna?
 Para seleccionar una columna, o mas astraidamente, mostrar la información de una columna, _Spark_ incluye el uso de funciones del motor de _SQL_, de aquí es posible usar la función select, primeramente hay que determinar cual es el comando o la nomenclatura propia de Spark para señalar una columna, Spark usa tres nomenclaturas para señalar una columna, las tres tendrán el mismo objetivo.
 * **x.col()**
 * **x.column()**
@@ -23,15 +23,14 @@ De hecho, no es necesario usar la función _col_ dentro de un _SELECT_, la facil
 
 ## Funciones Básicas de una Columna
 ### Ordenamiento de la Información
-Para ordenar la informacion, es posible usar la funcion sort(), esta Nos permite ordenar la información de un dataset de forma ascendente o descendente, por defecto se ordenan los valores ascendentemente <br>
-* ## sort()
+Para ordenar la información, es posible usar la funcion _*sort()*_, esta nos permite mostrar la información de un dataset de forma ascendente o descendente, según la especificación de una columna, por defecto se ordenan los valores ascendentemente <br>
+**`data.sort(col("ingreso_laboral"))`**<br>
+Al igual que SQL, tambien podemos usar la funcion _DESC_ para ordenar la informacion de un dataframe descendemente, la facilida de lengujae tambien permite usarlo de diversas formas, como por ejemplo: <br>
+* **`data.sort(col("ingreso_laboral").desc)`**
+* **`data.sort(desc("ingreso_laboral"))`**
 
-`data.sort(col("ingreso_laboral"))`
-
-* ## desc
-Se puede implementar de diferentes formas, pero su objetivo es mostrar la información de un dataframe de forma descedente.<br>
-`data.sort(col("ingreso_laboral").desc);`
-
+### Selecionar u Observar informacion mediante Condiciones
+Para evaluar condiciones, es necesario el uso de la funcion _where()_
 * ## where()
 Nos permite agregar una condición para la consulta<br>
 `data.select("grupo_ocupacion").where($"grupo_ocupacion".isNotNull).count`
