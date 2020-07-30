@@ -16,21 +16,21 @@ O si se desea mostrar la información de varias columnas al mismo tiempo:
 
 **`data.select(col("etnia"), col("area"), $"ingreso_laboral")`**
 
-Hay que distinguir el significado de uso de las funciones Select y col(), la diferencia es que col(), permite señalar o apuntar a una columna, dicho señalamiento creara un objeto de tipo Column, en cambio con el select podemos con dicha columna, usar su información para tratarla con diferentes funciones, esta creara un objeto de tipo DataFrame.
+Hay que distinguir el significado de uso de las funciones Select y _col()_, la diferencia es que col(), permite señalar o apuntar a una columna, dicho señalamiento creara un objeto de tipo Column, en cambio con el select podemos con dicha columna, usar su información para tratarla con diferentes funciones, esta creara un objeto de tipo DataFrame.
 De hecho, no es necesario usar la función _col_ dentro de un _SELECT_, la facilidad de lenguaje Spark nos permite señalar directamente la columna usando solo comillas.
 
 **`data.select("ingreso_laboral")`**
 
 ## Funciones Básicas de una Columna
 ### Ordenamiento de la Información
-Para ordenar la información, es posible usar la funcion _*sort()*_, esta nos permite mostrar la información de un dataset de forma ascendente o descendente, según la especificación de una columna, por defecto se ordenan los valores ascendentemente <br>
+Para ordenar la información, es posible usar la función _sort()_, esta nos permite mostrar la información de un dataframe de forma ascendente o descendente, según la especificación de una columna, por defecto se ordenan los valores ascendentemente <br>
 **`data.sort(col("ingreso_laboral"))`**<br>
-Al igual que SQL, tambien podemos usar la funcion _DESC_ para ordenar la informacion de un dataframe descendemente, la facilida de lengujae tambien permite usarlo de diversas formas, como por ejemplo: <br>
+Al igual que SQL, también podemos usar la funcion _DESC_ para ordenar la información de un dataframe descendemente, la facilidad de lenguaje también permite usarlo de diversas formas, como por ejemplo: <br>
 * **`data.sort(col("ingreso_laboral").desc)`**
 * **`data.sort(desc("ingreso_laboral"))`**
 
-### Selecionar u Observar informacion mediante Condiciones
-Para evaluar condiciones, es necesario el uso de la funcion _where()_
+### Analizar información mediante Condiciones
+Para evaluar condiciones, es necesario el uso de la función _where()_
 * ## where()
 Nos permite agregar una condición para la consulta<br>
 `data.select("grupo_ocupacion").where($"grupo_ocupacion".isNotNull).count`
