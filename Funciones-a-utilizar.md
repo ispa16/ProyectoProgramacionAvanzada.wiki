@@ -30,10 +30,9 @@ Al igual que SQL, también podemos usar la funcion _DESC_ para ordenar la inform
 * **`data.sort(desc("ingreso_laboral"))`**
 
 ### Analizar información mediante Condiciones
-Para evaluar condiciones, es necesario el uso de la función _where()_
-* ## where()
-Nos permite agregar una condición para la consulta<br>
-`data.select("grupo_ocupacion").where($"grupo_ocupacion".isNotNull).count`
+Para evaluar condiciones, es necesario el uso de la función _where()_, esta nos permite agregar una condición para la consulta
+
+**`data.select("grupo_ocupacion").where($"grupo_ocupacion" === "1 Mestizo")`**
 
 * ## distinct
 Nos devuelve los valores distintos que hay en la lista o columna<br>
