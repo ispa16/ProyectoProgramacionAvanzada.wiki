@@ -1,19 +1,31 @@
 # Funciones a utilizar
 Este apartado se centra especialmente en especificar las funciones o comandos que tuvieron lugar a lo largo del análisis de datos, realizado con las herramientas previamente mencionadas (Apache Spark y Apache Zeppelin).
-## ¿Como se observa la información una columna?
-Para selecionar una columan, o mas astraidamente, mostrar la informacion de una columna, _Spark_ incluye el uso de funciones del motor de _SQL_, de aqui es posible usar la funcion select, primeramente hay que determinar cual es el comando o la nomenclatura propia de Spark para señalar una columna, Spark usa tres nomenclaturas para señalar una columna.
+## Columnas
+### ¿Como se observa la información una columna?
+Para seleccionar una columna, o mas astraidamente, mostrar la información de una columna, _Spark_ incluye el uso de funciones del motor de _SQL_, de aquí es posible usar la función select, primeramente hay que determinar cual es el comando o la nomenclatura propia de Spark para señalar una columna, Spark usa tres nomenclaturas para señalar una columna, las tres tendrán el mismo objetivo.
 * **x.col()**
 * **x.column()**
 * **($"")**
 
-He aqui un ejemplo de su uso: `data.col("ingreso_laboral")`<br>
+He aquí un ejemplo de su uso: **`data.col("ingreso_laboral")`**<br>
 Ahora que sabemos cual es la nomenclatura, podemos usar la función SELECT para realizar una consulta de la información de dicha columna, de la siguiente manera:
 
-`data.select(col("etnia"), col("area"), $"ingreso_laboral")`
+**`data.select($"ingreso_laboral")`**
 
-Hay que distinguir el siginficado de uso de las
+O si se desea mostrar la información de varias columnas al mismo tiempo:
+
+**`data.select(col("etnia"), col("area"), $"ingreso_laboral")`**
+
+Hay que distinguir el significado de uso de las funciones Select y col(), la diferencia es que col(), permite señalar o apuntar a una columna, dicho señalamiento creara un objeto de tipo Column, en cambio con el select podemos con dicha columna, usar su información para tratarla con diferentes funciones, esta creara un objeto de tipo DataFrame.
+De hecho, no es necesario usar la función _col_ dentro de un _SELECT_, la facilidad de lenguaje Spark nos permite señalar directamente la columna usando solo comillas.
+
+**`data.select("ingreso_laboral")`**
+
+## Funciones Básicas de una Columna
+### Ordenamiento de la Información
+Para ordenar la informacion, es posible usar la funcion sort(), esta Nos permite ordenar la información de un dataset de forma ascendente o descendente, por defecto se ordenan los valores ascendentemente <br>
 * ## sort()
-Nos permite ordenar la información de un dataset de forma ascendente o descendente, por defecto se ordenan los valores ascendentemente<br>
+
 `data.sort(col("ingreso_laboral"))`
 
 * ## desc
