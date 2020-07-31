@@ -30,37 +30,60 @@ Al igual que SQL, también podemos usar la funcion _DESC_ para ordenar la inform
 * **`data.sort(col("ingreso_laboral").desc)`**
 * **`data.sort(desc("ingreso_laboral"))`**
 
-### Analizar información mediante Condiciones
+### Filtrar información mediante Condiciones
 Para evaluar condiciones, es necesario el uso de la función _where()_, esta nos permite agregar una condición para la consulta como en un lenguaje de programación ordinario, la única diferencia será que para una comparación de datos en igualdad, se usa triple signo igual(_===_) y para la desigualdad se usa (_=!=_) y de igual manera se podra usar los simbolos mayor y menor que y con su igualdad (_>, <,  <=, >=_)<br>
 **`data.select("grupo_ocupacion").where($"grupo_ocupacion" === "1 Mestizo")`**
 
-Esta función al igual que las otras se pueden complementar con distintas funciones, como lo es la de seleccionar los valores no nulos, incluirlos, no incluirlos, entre otras. Esto se permite mediante _isNotNull()_, esta devuelve los campos que se encuentren vacíos, generalmente usado dentro de una función de condicional, como lo es el _where()_<br>
-**`data.select("grupo_ocupacion").distinct.where($"grupo_ocupacion".isNotNull)`**
+Esta función al igual que las otras se pueden complementar con distintas funciones, como lo es la de seleccionar los valores no nulos, incluirlos, no incluirlos, entre otras. Esto se permite mediante _isNotNull()_, esta devuelve los campos que se encuentren vacíos, generalmente usado dentro de una función de condicional, como lo es el _where()_, por ejemplo si desea encontrar cuales son los valores no nulos de una columna<br>
+**`data.select("grupo_ocupacion").where($"grupo_ocupacion".isNotNull)`**<br>
+
+Y en caso contrario, si se desea encontrar que valores son nulos<br>
+**`data.select("grupo_ocupacion").where($"grupo_ocupacion".isNull)`**
 
 ### Agrupamiento de la información
-Se hace uso de la función _groupBy()_, esta nos permite agrupar los valores según el contenido de una columna<br>
+Se hace uso de la función _groupBy()_, esta nos permite agrupar los valores según el contenido de una columna, muy útil si se desea encontrar la frecuencia de dichos valores, he aquí un ejemplo básico de agrupamiento<br>
 **`data.select("grupo_ocupacion","ingreso_laboral").groupBy("grupo_ocupacion")`**
 
-### Seleccionar los datos distintos
-Para 
-Nos devuelve los valores distintos que hay en la lista o columna<br>
-**`data.select("grupo_ocupacion").distict`**
+### Seleccionar los datos únicos
+Para seleccionar los valores únicos o distintos de una columna es necesario hacer uso de la función _distinct_, la misma nos devuelve los valores dichos valores que hay en la lista o columna<br>
+**`data.select("grupo_ocupacion").distinct`**
+
+### Asignar un Alias a una columna
+La función _as()_ nos permite usar un alias para una columnas, ojo: _esta función no cambia el nombre de dicha columna del data-set, solo establece un indicador para ella como lo es un alias_<br>
+**`data.select(col("grupo_ocupacion").as("gp")).show`**
 
 ## Funciones Matemáticas y Estadísticas
 ### Conteo de datos
-Se puede decir de manera básica que un conteo no es mas que una función que suma uno a cada fila de una columna, se podría usar simplemente una funcion de suma pero existe la funcion _count()_, la cual nos permite sin mayor complicación contar los datos  que existe en el una columna, o incluso en el mismo dataset.
+Se puede decir de manera básica que un conteo no es mas que una función que suma uno a cada fila de una columna, se podría usar simplemente una funcion de suma pero existe la función _count()_, la cual nos permite sin mayor complicación contar los datos  que existe en el una columna, o incluso en el mismo dataset.<br>
 **`data.count()`**<br>
 **`data.select("grupo_ocupacion").count`**
 
+### Encontrar el valor Máximo
+Podemos hacer uso de la función _max()_ que ofrece la capacidad de evaluar las filas de una columna y de ellas determinar el máximo valor entre todos ellos, por ejemplo si queremos evaluar la persona con mayor edad, basta usar:<br>
+**`data.select(max("edad"))`**
+
+### Encontrar el valor Mínimo
+Al igual que existe la función para encontrar el valor máximo, existe la función para encontrar el valor mínimo _min()_ y funciona de la misma manera que el máximo, por ejemplo usando el mismo ejemplo anterior, si buscamos la persona con menor edad de un dataset:<br>
+**`data.select(min("edad"))`**
+
+### Promedio de datos
+Existen dos formas de sacar el promedio o la media de una columna, Spark incorpora la función _mean()_, y  también gracias a su lenguaje de integración, se puede usar la función _avg()_ de MySql, las dos ofrecerán el mismo resultado. por ejemplo con avg():*<br>
+**`data.select(avg("edad"))`**<br>
+Y en caso de querer usar mean: 
+**`data.select(mean("edad"))`**
+
 ### Suma de datos
-Es posible usar la información de un dataframe para realizar sumas<br>
-`data.select("ingreso_laboral").sum("ingreso_laboral")`
+Es posible usar la información de un dataframe para realizar una operación matemática como lo son las sumas, esta función por obviedad solo funciona con columnas que contengan datos numéricos<br>
+**`data.select("ingreso_laboral").sum("ingreso_laboral")`**
 
-
-
+### Análisis estadístico
+En Spark es posible usar un análisis estadístico sin la necesidad de escribir cada función que deseamos encontrar, para ello usamos la función _summary()_, que es una recopilación de dichas funciones, por defecto al usarla muestra el valor máximo, el valor minimo 
 * ## summary()
 Realiza un analisis estadistico de todas las columna<br>
 `data.summary`
+
+
+
 
 * ## stat()
 Permite acceder a funciones de estadísticas para los dataframes<br>
