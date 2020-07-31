@@ -67,9 +67,9 @@ Al igual que existe la función para encontrar el valor máximo, existe la funci
 **`data.select(min("edad"))`**
 
 ### Promedio de datos
-Existen dos formas de sacar el promedio o la media de una columna, Spark incorpora la función _mean()_, y  también gracias a su lenguaje de integración, se puede usar la función _avg()_ de MySql, las dos ofrecerán el mismo resultado. por ejemplo con avg():*<br>
+Existen dos formas de sacar el promedio o la media de una columna, Spark incorpora la función _mean()_, y  también gracias a su lenguaje de integración, se puede usar la función _avg()_ de MySql, las dos ofrecerán el mismo resultado. por ejemplo con avg():<br>
 **`data.select(avg("edad"))`**<br>
-Y en caso de querer usar mean: 
+Y en caso de querer usar mean:<br> 
 **`data.select(mean("edad"))`**
 
 ### Suma de datos
@@ -77,26 +77,23 @@ Es posible usar la información de un dataframe para realizar una operación mat
 **`data.select("ingreso_laboral").sum("ingreso_laboral")`**
 
 ### Análisis estadístico
-En Spark es posible usar un análisis estadístico sin la necesidad de escribir cada función que deseamos encontrar, para ello usamos la función _summary()_, que es una recopilación de dichas funciones, por defecto al usarla muestra el valor máximo, el valor minimo 
-* ## summary()
-Realiza un analisis estadistico de todas las columna<br>
-`data.summary`
+En Spark es posible usar un análisis estadístico sin la necesidad de escribir cada función que deseamos encontrar, para ello usamos la función _summary()_, que es una recopilación de dichas funciones, por defecto al usarla muestra conteo de datos, valor máximo, valor mínimo, la media, desviación estándar, 25% de datos, 50% de datos y el 75% de datos. Para usarla hay que tener en cuenta que esta función no se aplica a todo el dataFrame, si se realiza esta funcion de esta manera nos provocara un error en el que mostrara todos los resultados como nulos <br>
+ERROR: **`data.summary`**<br>
+Para la consulta correcta hay que especificar las columnas en la que deseamos que realice dicho análisis<br>
+CORRECTO: **`data.select("anio").summary()`**<br>
+Esta, ademas ofrece la posibilidad de  usarla como una función multicolumna, es decir realizar el análisis para varias columnas simultáneamente, y la posibilidad de realizar este análisis para columnas que no sean numéricas, por ejemplo si seleccionamos la columna "genero" con este análisis solo ofrecerá tres resultados, el conteo, el mínimo (mediante la información alfabética) y el máximo (mediante la información alfabética), asi tambien la posibilidad de solo seleccionar campos específicos del summary. Por ejemplo:<br>
+* Multicolumna: **`data.select("anio", "genero").summary()`**<br>
+* Campos Específicos del Summary: **`data.select("anio", "genero").summary("count", "min")`**
 
-
-
-
-* ## stat()
-Permite acceder a funciones de estadísticas para los dataframes<br>
-`data.stat`
-
-* ## stat.crosstab()
-Calcula una tabla de frecuencias por pares de las columnas dadas.<br>
+### Elaboracion de T
+Existe la función _stat()_, esta permite acceder a funciones estadisticas del dtafaFrame, pero si se usa simultanemanet con la funciojn _crosstab_, permitira calcular una tabla de frecuencias por pares de las columnas dadas.<br>
 `data.stat.crosstab("anio", "genero").orderBy("anio_genero")`
 
-* ## pivot()
+### Tablas Dinamicas
 Al igual que el stat.crosstab esta también calcula una tabla de frecuencias por pares de las columnas dadas, tiene la particularidad de que permite realizar muchas operaciones con el uso de funciones como _avg(), sum(), max(), min()_ e incluso la implementación de algunas mas con el uso de agg(), al contrario del crosstab que solo permite contar. <br>
 `data.groupBy("anio").pivot("genero").avg("edad").orderBy("anio").show`
 
-* ## z.show()
-Permite visualizar el contenido de un dataframe y configurar la visualizacion, _esta función solo esta disponible para Apache Zeppelin, ya que Spark no cuenta con una interfaz para visualizar los datos_<br>
+## Otras Funciones
+### Mostrar los resultados de una sentencia (z.show)
+Permite visualizar el contenido de un dataframe y configurar la visualización a manera gráfica, existen diversas alternativas como gráficas de pastel, gráficas lineales, gráficas de punto, entre otras, cabe recalcar que: _esta función solo esta disponible para Apache Zeppelin, ya que Spark no cuenta con una interfaz para visualizar los datos_<br>
 `z.show(data)`
