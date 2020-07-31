@@ -19,9 +19,9 @@ De hecho, no es necesario usar la función _col_ dentro de un _SELECT_, la facil
 **`data.select("ingreso_laboral")`**
 
 ## Funciones Básicas de una Columna
-### Mostrar la información de una o varias columnas
-Con el uso de la función _show()_, podemos denotar cual es el resultado de una sentencia, esto llega a ser útil y esencial por ejemplo escoger una columna para observar su información, o al escribir una sentencia para observar cual es el resultado, esta función se usa al final de una sentencia y como dato adicional se puede decir que no es necesario poner los paréntesis, el resultado sera igual.<br>
-**`data.sort(col("ingreso_laboral").desc).show`**
+### Mostrar la Información de una o varias columnas
+Con el uso de la función _show()_, podemos denotar cual es el resultado de una sentencia, esto llega a ser útil y esencial por ejemplo escoger una columna para observar su información, o al escribir una sentencia para observar cual es el resultado, esta función se usa al final de una sentencia y como dato adicional se puede decir que: _no es necesario poner los paréntesis, el resultado sera igual_.<br>
+**`data.select(col("ingreso_laboral").show`**
 
 ### Ordenamiento de la Información
 Para ordenar la información, es posible usar la función _sort()_, esta nos permite mostrar la información de un dataframe de forma ascendente o descendente, según la especificación de una columna, por defecto se ordenan los valores ascendentemente <br>
