@@ -50,20 +50,20 @@ Se hace uso de la función _groupBy()_, esta nos permite agrupar los valores seg
 ### Seleccionar los datos distintos
 Para 
 Nos devuelve los valores distintos que hay en la lista o columna<br>
-`data.select("grupo_ocupacion").distict`
+**`data.select("grupo_ocupacion").distict`**
 
-## Funciones Matemática y Estadísticas
+## Funciones Matemáticas y Estadísticas
 ### Conteo de datos
-Se puede decir de manera básica que un conteo no es mas que una función que suma uno a cada fila de una columna, pero su 
+Se puede decir de manera básica que un conteo no es mas que una función que suma uno a cada fila de una columna, se podría usar simplemente una funcion de suma pero existe la funcion _count()_, la cual nos permite sin mayor complicación contar los datos  que existe en el una columna, o incluso en el mismo dataset.
 
-* ## sum()
-Nos permite sumar los valores de una columna<br>
+**`data.count()`**<br>
+**`data.select("grupo_ocupacion").count`**
+
+### Suma de datos
+Es posible usar la informacion de un dataframe para realizar sumas<br>
 `data.select("ingreso_laboral").sum("ingreso_laboral")`
 
 
-* ## count()
-Nos permite contar los elementos que hay dentro de una columna<br>
-`data.select("grupo_ocupacion","ingreso_laboral").groupBy("grupo_ocupacion").count`
 
 * ## summary()
 Realiza un analisis estadistico de todas las columna<br>
