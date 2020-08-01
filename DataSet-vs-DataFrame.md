@@ -1,11 +1,11 @@
 # DataSet vs DataFrame 
 <br>
-<p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/DatasetDiagram.png/>
+<p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/descarga.jpg/>
 </p>
 
 ## ¿Qué es un data set ?
 <br>
-<p align="center"> <img src= https://www.feedingthemachine.cl/wp-content/uploads/2019/03/DatasetDiagram.png/>
+<p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/DatasetDiagram.png/>
 </p>
 Se puede definir a ApacEl término dataset en sí es un término extranjero, un anglicismo, que hemos incorporado a nuestra lengua como un término más en los países hispanohablantes. Su traducción a nuestra lengua sería conjunto de datos y es una colección de datos habitualmente tabulada.
 
