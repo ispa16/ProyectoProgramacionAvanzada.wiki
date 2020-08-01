@@ -85,12 +85,12 @@ Esta, ademas ofrece la posibilidad de  usarla como una función multicolumna, es
 * Multicolumna: **`data.select("anio", "genero").summary()`**<br>
 * Campos Específicos del Summary: **`data.select("anio", "genero").summary("count", "min")`**
 
-### Elaboracion de T
-Existe la función _stat()_, esta permite acceder a funciones estadisticas del dtafaFrame, pero si se usa simultanemanet con la funciojn _crosstab_, permitira calcular una tabla de frecuencias por pares de las columnas dadas.<br>
+### Análisis de Pares de columnas
+Existe la función _stat()_, esta permite acceder a funciones estadísticas del dataframe, pero si se usa simultáneamente con la función _crosstab_, permitirá calcular una tabla de frecuencias por pares de las columnas dadas.<br>
 `data.stat.crosstab("anio", "genero").orderBy("anio_genero")`
 
-### Tablas Dinamicas
-Al igual que el stat.crosstab esta también calcula una tabla de frecuencias por pares de las columnas dadas, tiene la particularidad de que permite realizar muchas operaciones con el uso de funciones como _avg(), sum(), max(), min()_ e incluso la implementación de algunas mas con el uso de agg(), al contrario del crosstab que solo permite contar. <br>
+### Tablas Dinámicas (Pivote)
+Al igual que el _stat.crosstab_ esta función también calcula una tabla de frecuencias por pares de columnas, pero esta ademas tiene la particularidad de que permite realizar muchas operaciones con el uso de funciones como _avg(), sum(), max(), min()_ e incluso la implementación de algunas mas con el uso de agg(), al contrario del crosstab que solo nos permite contar. <br>
 `data.groupBy("anio").pivot("genero").avg("edad").orderBy("anio").show`
 
 ## Otras Funciones
