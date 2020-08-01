@@ -76,10 +76,13 @@ Es posible usar la información de un dataframe para realizar una operación mat
 **`data.select("ingreso_laboral").sum("ingreso_laboral")`**
 
 ### Análisis estadístico
-En Spark es posible usar un análisis estadístico sin la necesidad de escribir cada función que deseamos encontrar, para ello usamos la función _summary()_, que es una recopilación de dichas funciones, por defecto al usarla muestra conteo de datos, valor máximo, valor mínimo, la media, desviación estándar, 25% de datos, 50% de datos y el 75% de datos. Para usarla hay que tener en cuenta que esta función no se aplica a todo el dataFrame, si se realiza esta funcion de esta manera nos provocara un error en el que mostrara todos los resultados como nulos <br>
-ERROR: **`data.summary`**<br>
-Para la consulta correcta hay que especificar las columnas en la que deseamos que realice dicho análisis<br>
-CORRECTO: **`data.select("anio").summary()`**<br>
+En Spark es posible usar un análisis estadístico sin la necesidad de escribir cada función que deseamos encontrar, para ello usamos la función _summary()_, que es una recopilación de dichas funciones, por defecto al usarla muestra conteo de datos, valor máximo, valor mínimo, la media, desviación estándar, 25% de datos, 50% de datos y el 75% de datos. Para usarla hay que tener en cuenta que esta función no se aplica a todo el dataFrame, si se realiza esta funcion de esta manera nos provocara un error en el que mostrara todos los resultados como nulos: <br>
+> ERROR: **`data.summary`**<br>
+
+Para la consulta correcta hay que especificar las columnas en la que deseamos que realice dicho análisis:<br>
+
+> CORRECTO: **`data.select("anio").summary()`**<br>
+
 Esta, ademas ofrece la posibilidad de  usarla como una función multicolumna, es decir realizar el análisis para varias columnas simultáneamente, y la posibilidad de realizar este análisis para columnas que no sean numéricas, por ejemplo si seleccionamos la columna "genero" con este análisis solo ofrecerá tres resultados, el conteo, el mínimo (mediante la información alfabética) y el máximo (mediante la información alfabética), así también la posibilidad de solo seleccionar campos específicos del summary. Por ejemplo:<br>
 * Multicolumna: **`data.select("anio", "genero").summary()`**<br>
 * Campos Específicos del Summary: **`data.select("anio", "genero").summary("count", "min")`**
