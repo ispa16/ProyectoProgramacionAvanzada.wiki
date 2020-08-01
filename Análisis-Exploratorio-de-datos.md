@@ -1,7 +1,6 @@
 # Análisis Exploratorio de datos (EDA)
 
 El análisis exploratorio tiene como objetivo identificar el modelo teórico más adecuado para representar la población de la cual proceden los datos muestrales. Dicho análisis se basa en gráficos y estadísticos que permiten explorar la distribución identificando características tales como: valores atípicos o outliers, saltos o discontinuidades, concentraciones de valores, forma de la distribución, etc. Por otra parte, este análisis se puede realizar sobre todos los casos conjuntamente o de forma separada por grupos. En este último caso los gráficos y estadísticos permiten identificar si los datos proceden de una o varias poblaciones, considerando la variable que determina los grupos como factor diferenciador de las poblaciones. También permite comprobar, mediante técnicas gráficas y contrastes no paramétricos, si los datos han sido extraídos de una población con distribución aproximadamente normal.
-<br>
 <p align="center">
   <img src=https://miro.medium.com/max/1130/1*3sr-fMg4S_yEncGsIjyG9A.png width="400" height="300"/>
 </p>
@@ -21,12 +20,12 @@ Los cálculos estadísticos orientan sobre la fiabilidad de las muestras usadas,
 
 
 ## Definiciones de los Datos
-**¿Qué es una variable?** 
+**¿Qué es una variable?** <br>
+Una variable es una cantidad, cualidad o característica mesurable, es decir, que se puede medir.<br>
 
-Una variable es una cantidad, cualidad o característica mesurable, es decir, que se puede medir.
-**¿Qué es un valor?** 
+**¿Qué es un valor?** <br>
+Un valor es el estado de la variable en el momento en que fue medida. El valor de una variable puede cambiar de una medición a otra.<br>
 
-Un valor es el estado de la variable en el momento en que fue medida. El valor de una variable puede cambiar de una medición a otra.
 **¿Qué es una observación?** 
 
 Una observación es un conjunto de mediciones realizadas en condiciones similares (usualmente todas las mediciones de una observación son realizadas al mismo tiempo y sobre el mismo objeto). Una observación contiene muchos valores, cada uno asociado a una variable diferente. En algunas ocasiones nos referiremos a una observación como un punto específico (data point en inglés).
