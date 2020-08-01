@@ -8,18 +8,17 @@ Para seleccionar una columna, o mas astraidamente, mostrar la información de un
 * **($"")**
 
 He aquí un ejemplo de su uso: **`data.col("ingreso_laboral")`**<br>
-Ahora que sabemos cual es la nomenclatura, podemos usar la función SELECT para realizar una consulta de la información de dicha columna, de la siguiente manera:
+Ahora que sabemos cual es la nomenclatura, podemos usar la función SELECT para realizar una consulta de la información de dicha columna, de la siguiente manera:<br>
 **`data.select($"ingreso_laboral")`**
 
-O si se desea mostrar la información de varias columnas al mismo tiempo:
+O si se desea mostrar la información de varias columnas al mismo tiempo:<br>
 **`data.select(col("etnia"), col("area"), $"ingreso_laboral")`**
 
-Hay que distinguir el significado de uso de las funciones Select y _col()_, la diferencia es que col(), permite señalar o apuntar a una columna, dicho señalamiento creara un objeto de tipo Column, en cambio con el select podemos con dicha columna, usar su información para tratarla con diferentes funciones, esta creara un objeto de tipo DataFrame.
-De hecho, no es necesario usar la función _col_ dentro de un _SELECT_, la facilidad de lenguaje Spark nos permite señalar directamente la columna usando solo comillas.
+Hay que distinguir el significado de uso de las funciones _select()_ y _col()_, la diferencia es que _col_, permite señalar o apuntar a una columna, dicho señalamiento creara un objeto de tipo Column, en cambio con el select podemos con dicha columna, usar su información para tratarla con diferentes funciones a manera de consulta como en una base de datos SQL, esta creara un objeto de tipo DataFrame. De hecho, no es necesario usar la función _col_ dentro de un _select_, la facilidad de lenguaje Spark nos permite señalar directamente la columna usando solo comillas.<br>
 **`data.select("ingreso_laboral")`**
 
 ## Funciones Básicas de una Columna
-### Mostrar la Información de una o varias columnas
+### Mostrar la Información de sentencias de una o varias columnas
 Con el uso de la función _show()_, podemos denotar cual es el resultado de una sentencia, esto llega a ser útil y esencial por ejemplo escoger una columna para observar su información, o al escribir una sentencia para observar cual es el resultado, esta función se usa al final de una sentencia y como dato adicional se puede decir que: _no es necesario poner los paréntesis, el resultado sera igual_.<br>
 **`data.select(col("ingreso_laboral").show`**
 
@@ -81,19 +80,19 @@ En Spark es posible usar un análisis estadístico sin la necesidad de escribir 
 ERROR: **`data.summary`**<br>
 Para la consulta correcta hay que especificar las columnas en la que deseamos que realice dicho análisis<br>
 CORRECTO: **`data.select("anio").summary()`**<br>
-Esta, ademas ofrece la posibilidad de  usarla como una función multicolumna, es decir realizar el análisis para varias columnas simultáneamente, y la posibilidad de realizar este análisis para columnas que no sean numéricas, por ejemplo si seleccionamos la columna "genero" con este análisis solo ofrecerá tres resultados, el conteo, el mínimo (mediante la información alfabética) y el máximo (mediante la información alfabética), asi tambien la posibilidad de solo seleccionar campos específicos del summary. Por ejemplo:<br>
+Esta, ademas ofrece la posibilidad de  usarla como una función multicolumna, es decir realizar el análisis para varias columnas simultáneamente, y la posibilidad de realizar este análisis para columnas que no sean numéricas, por ejemplo si seleccionamos la columna "genero" con este análisis solo ofrecerá tres resultados, el conteo, el mínimo (mediante la información alfabética) y el máximo (mediante la información alfabética), así también la posibilidad de solo seleccionar campos específicos del summary. Por ejemplo:<br>
 * Multicolumna: **`data.select("anio", "genero").summary()`**<br>
 * Campos Específicos del Summary: **`data.select("anio", "genero").summary("count", "min")`**
 
 ### Análisis de Pares de columnas
-Existe la función _stat()_, esta permite acceder a funciones estadísticas del dataframe, pero si se usa simultáneamente con la función _crosstab_, permitirá calcular una tabla de frecuencias por pares de las columnas dadas.<br>
-`data.stat.crosstab("anio", "genero").orderBy("anio_genero")`
+Existe la función _stat_, esta permite acceder a funciones estadísticas del dataframe, pero si se usa simultáneamente con la función _crosstab_, permitirá calcular una tabla de frecuencias por pares de las columnas seleccionadas.<br>
+**`data.stat.crosstab("anio", "genero")`**
 
 ### Tablas Dinámicas (Pivote)
 Al igual que el _stat.crosstab_ esta función también calcula una tabla de frecuencias por pares de columnas, pero esta ademas tiene la particularidad de que permite realizar muchas operaciones con el uso de funciones como _avg(), sum(), max(), min()_ e incluso la implementación de algunas mas con el uso de agg(), al contrario del crosstab que solo nos permite contar. <br>
-`data.groupBy("anio").pivot("genero").avg("edad").orderBy("anio").show`
+**`data.groupBy("anio").pivot("genero").avg("edad")`**
 
 ## Otras Funciones
 ### Mostrar los resultados de una sentencia (z.show)
 Permite visualizar el contenido de un dataframe y configurar la visualización a manera gráfica, existen diversas alternativas como gráficas de pastel, gráficas lineales, gráficas de punto, entre otras, cabe recalcar que: _esta función solo esta disponible para Apache Zeppelin, ya que Spark no cuenta con una interfaz para visualizar los datos_<br>
-`z.show(data)`
+**`z.show(data)`**
