@@ -99,3 +99,7 @@ Al igual que el _stat.crosstab_ esta función también calcula una tabla de frec
 ### Mostrar los resultados de una sentencia (z.show)
 Permite visualizar el contenido de un dataframe y configurar la visualización a manera gráfica, existen diversas alternativas como gráficas de pastel, gráficas lineales, gráficas de punto, entre otras, cabe recalcar que: _esta función solo esta disponible para Apache Zeppelin, ya que Spark no cuenta con una interfaz para visualizar los datos_<br>
 **`z.show(data)`**
+
+# Bibliografía
+Apache Spark(2020). _Class functions._ Recuperado de: https://www.powerdata.es/big-data
+Apache Spark(2020). _Scala Doc._ Recuperado de: https://www.powerdata.es/big-data
