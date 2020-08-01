@@ -18,3 +18,14 @@ Si nos movemos en el contexto de Big Data, entendemos por dataset aquellos conju
 Podríamos definir un  dataset como una colección o representación de datos residentes en memoria con un modelo de programación relacional coherente e independientemente sea cual sea el origen de los datos que contiene. 
 
 Una de las principales características de los datasets es que ya tienen una estructura, a diferencia de los RDD,  conocidos como conjuntos de datos desestructurados y definidos  como una colección de elementos tolerante a fallos y son capaces de  operar en paralelo.
+
+
+## ¿Qué es un data frame?
+<br>
+<p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/images.png/>
+</p>
+El término dataframe, al igual que el término dataset, es un término extranjero que hemos incorporado en nuestra lengua y que no tiene una traducción exacta. Podríamos como hoja de datos o marco de datos.  Los dataframes son una clase de objetos especial en el lenguaje de programación R. 
+
+Este tipo de organización de datos se utiliza normalmente cuando se realiza un estudio estadístico sobre los objetos de una muestra, la información y los datos de la muestra se organizan en un dataframe. Se organizan en una hoja de datos, en los que cada fila corresponde a un objeto de la muestra y cada columna a una variable. Esta característica de organización de datos es la misma que en los datasets.
+
+Si hablamos de la estructura de un dataframe es muy similar a la de una matriz. Pero en una matriz solamente se admiten valores numéricos, a diferencia de la matriz, en un dataframe se puede incluir también datos alfanuméricos en su contenido. 
