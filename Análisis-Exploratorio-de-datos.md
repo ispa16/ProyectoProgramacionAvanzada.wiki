@@ -20,15 +20,22 @@ Los cálculos estadísticos orientan sobre la fiabilidad de las muestras usadas,
 </p>
 
 
-## Términos necesarios:
-* Una variable es una cantidad, cualidad o característica mesurable, es decir, que se puede medir.
-* Un valor es el estado de la variable en el momento en que fue medida. El valor de una variable puede cambiar de una medición a otra.
-* Una observación es un conjunto de mediciones realizadas en condiciones similares (usualmente todas las mediciones de una observación son realizadas al mismo tiempo y sobre el mismo objeto). Una observación contiene muchos valores, cada uno asociado a una variable diferente. En algunas ocasiones nos referiremos
-a una observación como un punto específico (data point en inglés).
+## Definiciones de los Datos
+**¿Qué es una variable?** 
 
-* Los datos tabulares (tabular data en inglés) son un conjunto de valores, cada uno asociado a una variable y a una observación. Los datos tabulares están ordenados si cada valor está almacenado en su propia “celda”, cada variable cuenta con su propia columna, y cada observación corresponde a una fila.
+Una variable es una cantidad, cualidad o característica mesurable, es decir, que se puede medir.
+**¿Qué es un valor?** 
 
-## DataSet vs DataFrame 
+Un valor es el estado de la variable en el momento en que fue medida. El valor de una variable puede cambiar de una medición a otra.
+**¿Qué es una observación?** 
+
+Una observación es un conjunto de mediciones realizadas en condiciones similares (usualmente todas las mediciones de una observación son realizadas al mismo tiempo y sobre el mismo objeto). Una observación contiene muchos valores, cada uno asociado a una variable diferente. En algunas ocasiones nos referiremos a una observación como un punto específico (data point en inglés).
+
+**¿A qué se denomina datos tabulares?** 
+
+Los datos tabulares (tabular data en inglés) son un conjunto de valores, cada uno asociado a una variable y a una observación. Los datos tabulares están ordenados si cada valor está almacenado en su propia “celda”, cada variable cuenta con su propia columna, y cada observación corresponde a una fila.
+
+## DataSet y DataFrame 
 <br>
 <p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/descarga.jpg/>
 </p>
