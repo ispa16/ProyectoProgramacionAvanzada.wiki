@@ -1,6 +1,6 @@
 # DataSet vs DataFrame 
 <br>
-<p align="center"> <img src= https://anuj1207.files.wordpress.com/2019/02/apache-spark-rdd-vs-dataframe-vs-dataset-1-e1551004914426.jpg?w=350&h=200&crop=1/>
+<p align="center"> <img src= https://github.com/ispa16/ProyectoProgramacionAvanzada/blob/master/codigoPrueba/old/DatasetDiagram.png/>
 </p>
 
 ## ¿Qué es un data set ?
