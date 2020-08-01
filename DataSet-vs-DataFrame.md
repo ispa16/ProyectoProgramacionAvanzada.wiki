@@ -29,3 +29,19 @@ El término dataframe, al igual que el término dataset, es un término extranje
 Este tipo de organización de datos se utiliza normalmente cuando se realiza un estudio estadístico sobre los objetos de una muestra, la información y los datos de la muestra se organizan en un dataframe. Se organizan en una hoja de datos, en los que cada fila corresponde a un objeto de la muestra y cada columna a una variable. Esta característica de organización de datos es la misma que en los datasets.
 
 Si hablamos de la estructura de un dataframe es muy similar a la de una matriz. Pero en una matriz solamente se admiten valores numéricos, a diferencia de la matriz, en un dataframe se puede incluir también datos alfanuméricos en su contenido. 
+
+## ¿Qué diferencia un dataset de un dataframe?
+<br>
+Hemos visto ya que tanto un dataset como un dataframe son conjuntos de datos organizados en estructuras rectangulares en forma de tabla o matriz, que almacenan sus datos en filas y columnas y  con unas variables que corresponden a unos objetos.
+
+Lo que diferencia a un dataframe de un dataset es que un dataframe es un dataset que a la vez está organizado en columnas, de modo que en el dataframe tendremos los datos estructurados y cada columna con su nombre correspondiente. 
+
+Las matrices almacenan un único tipo de datos pero en las matrices del dataframe se aceptan valores alfanuméricos por lo que otra característica que les diferencia es que el dataframe puede contener distintos tipos de datos.
+
+Esta organización nos facilitará y hará más sencillo consultar, modificar o transformar el conjunto de datos contenidos en la hoja de datos.
+
+# Bibliografía
+
+Balagueró Thaís(2018). _¿Qué son los datasets y los dataframes en el Big Data?._ Recuperado de:https://www.deustoformacion.com/blog/programacion-diseno-web/que-son-datasets-dataframes-big-data
+
+Requena Abraham(2017). _Datasets y DataFrames en Apache Spark._ Recuperado de: https://openwebinars.net/blog/datasets-y-dataframes-en-apache-spark/
