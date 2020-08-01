@@ -101,5 +101,5 @@ Permite visualizar el contenido de un dataframe y configurar la visualización a
 **`z.show(data)`**
 
 # Bibliografía
-Apache Spark(2020). _Class functions._ Recuperado de: https://spark.apache.org/docs/latest/api/java/org/apache/spark/sql/functions.html
+Apache Spark(2020). _Class functions._ Recuperado de: https://spark.apache.org/docs/latest/api/java/org/apache/spark/sql/functions.html <br>
 Apache Spark(2020). _Scala Doc._ Recuperado de: https://spark.apache.org/docs/latest/api/scala/org/apache/spark/sql/Column.html
