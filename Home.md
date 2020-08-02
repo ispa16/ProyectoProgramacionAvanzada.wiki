@@ -16,6 +16,7 @@ Abril 2020 - Agosto 2020 </div>
 Este repositorio tiene como fin extraer información y estadísticas interesantes de un dataset de tipo CSV denominado <b>"Datos_ENEMDU_PEA_v2.csv"</b>, mediante el uso de programación avanzada, específicamente de una API, <b>APACHE SPARK</b>.
 <br>
 <br>
+<center>
 <h2>Contenidos</h2>
 <a href="https://github.com/ispa16/ProyectoProgramacionAvanzada/wiki/An%C3%A1lisis-Exploratorio-de-datos">
 Análisis Exploratorio de datos (EDA)</a><br>
@@ -24,6 +25,6 @@ Análisis Exploratorio de datos (EDA)</a><br>
 <a href="https://github.com/ispa16/ProyectoProgramacionAvanzada/wiki/Big-Data">Big Data</a><br>
 <a href="https://github.com/ispa16/ProyectoProgramacionAvanzada/wiki/Funciones-a-utilizar">Funciones a utilizar</a><br>
 <a href="https://github.com/ispa16/ProyectoProgramacionAvanzada/wiki/Informaci%C3%B3n-General">Informacion General</a><br>
-
+</center>
 
 
